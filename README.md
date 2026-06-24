@@ -74,11 +74,6 @@ Modern e-commerce application with responsive design.
 
 Web application to manage and analyze daily expenses.
 
-### 🤖 AI Disease Prediction System
-
-Machine learning-based healthcare prediction project.
-
----
 
 ## 📊 GitHub Stats
 
